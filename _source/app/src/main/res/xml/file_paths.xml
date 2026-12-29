@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Downloaded APKs. Private storage, so that no other app can replace one before
+         it is installed. -->
+    <files-path
+        name="downloads"
+        path="downloads/" />
+</paths>

@@ -1,0 +1,123 @@
+<resources>
+    <!-- Tabs -->
+    <string name="tab_installed">Yüklü</string>
+    <string name="tab_store">Mağaza</string>
+    <string name="tab_settings">Ayarlar</string>
+    <string name="tab_about">Hakkında</string>
+
+    <!-- Onboarding -->
+    <string name="onb_welcome_title">Suitefish\'e hoş geldiniz</string>
+    <string name="onb_welcome_body">Suitefish, hafif ve açık kaynaklı bir uygulama mağazası istemcisidir. Çevrimiçi bir katalog sunucusuna bağlanır, mevcut uygulamaları listeler ve bunları indirip yüklemenize olanak tanır.</string>
+
+    <string name="risk_title">Kullanım sorumluluğu size aittir</string>
+    <string name="risk_body">Suitefish\'i tamamen kendi sorumluluğunuzda kullanırsınız. Bu uygulama, resmi uygulama mağazalarının dışındaki çevrimiçi bir kaynaktan yazılım yükler.\n\nYanlış, kötü amaçlı veya hatalı yapılandırılmış özel bir sunucu kullanmak sizi güvenlik açıklarına, kötü amaçlı yazılımlara veya veri sızıntılarına maruz bırakabilir. Yalnızca tamamen güvendiğiniz sunuculara bağlanın. Ne geliştirici ne de Suitefish, bu uygulamanın veya özel bir sunucunun kullanımından kaynaklanan herhangi bir zarardan, veri kaybından veya güvenlik olayından sorumlu değildir.</string>
+
+    <string name="privacy_title">Gizlilik bildirimi</string>
+    <string name="privacy_body_default">Suitefish şu anda varsayılan sunucuyu kullanacak şekilde yapılandırılmış.\n\nVarsayılan sunucu kullanıldığında, uygulama verilerini (uygulama listeleri, görseller ve indirmeler) suitefish.com web sitesinden alır. Devam ederek suitefish.com üzerinde yayımlanan veri politikasını kabul edersiniz. Lütfen uygulamayı kullanmadan önce bu politikayı inceleyin.\n\nBu bildirim her başlatmada gösterilir.</string>
+    <string name="privacy_body_custom">Suitefish şu anda özel bir sunucuyu kullanacak şekilde yapılandırılmış:\n\n%1$s\n\nTüm uygulama listeleri, görseller ve indirmeler bu sunucudan alınır. Suitefish, özel sunucuların güvenilirliğini veya gizlilik uygulamalarını doğrulayamaz — bağlandığınız sunucudan siz sorumlusunuz.\n\nBu bildirim her başlatmada gösterilir.</string>
+    <string name="privacy_accept">Anlıyorum ve kabul ediyorum</string>
+    <string name="privacy_decline">Çıkış</string>
+
+    <!-- Server selection -->
+    <string name="server_choose_title">Bir sunucu seçin</string>
+    <string name="server_choose_body">Suitefish, uygulamaları yüklemek için bir katalog sunucusuna ihtiyaç duyar. Varsayılan sunucuyu kullanabilir veya uygulamayı kendi özel sunucunuza yönlendirebilirsiniz. Bu seçim kaydedilir ve daha sonra Ayarlar\'dan değiştirilebilir.</string>
+    <string name="server_default">Varsayılan sunucu</string>
+    <string name="server_default_sub">Resmi suitefish.com kataloğunu kullan.</string>
+    <string name="server_custom">Özel sunucu</string>
+    <string name="server_custom_sub">Kendi katalog sunucunuza bağlanın.</string>
+    <string name="server_custom_help">HTTPS gereklidir ve zorunlu tutulur. Erişilebilir bir çevrimiçi alan adı veya IP girin. 443 dışında bir bağlantı noktası kullanmak için :port ekleyin (örneğin example.com:8443).</string>
+    <string name="onb_accept_risk">Riskleri anlıyorum ve kabul ediyorum</string>
+    <string name="accept_risk_first">Devam etmek için önce risk bildirimini kabul edin.</string>
+
+    <!-- Insecure TLS toggle -->
+    <string name="allow_insecure_title">Güvenilmeyen sertifikalara izin ver</string>
+    <string name="allow_insecure_onb">Güvenilmeyen / kendinden imzalı sertifikalara izin ver</string>
+    <string name="allow_insecure_sub">Kendinden imzalı veya başka şekilde güvenilmeyen HTTPS sertifikalarını kabul edin. Bunu yalnızca kontrol ettiğiniz ve güvendiğiniz bir sunucu için etkinleştirin.</string>
+    <string name="allow_insecure_warn_title">Güvenilmeyen sertifika kabul edilsin mi?</string>
+    <string name="allow_insecure_warn_body">Suitefish, sunucunuzun sertifikasını kimin verdiğini bilmeden kabul eder. Bir sonraki bağlantıda gördüğü sertifikayı hatırlar ve bundan sonra diğer tüm sertifikaları reddeder.\n\nBu ilk bağlantıyı ele geçiren biri size kötü amaçlı yazılım gönderebilir. Bunu yalnızca kendi sunucunuz için açın ve ilk kez güvendiğiniz bir ağda bağlanın. Sertifikayı daha sonra değiştirirseniz bu seçeneği kapatıp yeniden açın.\n\nYine de açılsın mı?</string>
+    <string name="allow_insecure_enable">Etkinleştir</string>
+    <string name="server_continue">Devam</string>
+    <string name="server_invalid">Geçersiz sunucu. Geçerli bir çevrimiçi alan adı veya IP girin. HTTPS zorunludur; yalnızca :port eklenebilir.</string>
+    <string name="server_unreachable">Sunucuya HTTPS üzerinden ulaşılamadı. Adresi ve bağlantınızı kontrol edin.</string>
+    <string name="server_no_catalog">Sunucu yanıt veriyor ancak bir Suitefish kataloğu göndermedi. Adresi kontrol edin. Mağaza kapatılmış da olabilir.</string>
+    <string name="cert_changed">Sunucunuzun sertifikası değişti, bu yüzden Suitefish bağlanmadı. Sertifikayı siz değiştirdiyseniz ayarlarda güvenilmeyen sertifikalara izin verme seçeneğini kapatıp yeniden açın. Aksi halde biri bağlantıyı dinliyor olabilir.</string>
+
+    <!-- Store / lists -->
+    <string name="search_hint">Uygulama ara…</string>
+    <string name="btn_sync">Kataloğu eşitle</string>
+    <string name="btn_check_updates">Güncellemeleri denetle</string>
+    <string name="filter_all">Tüm kategoriler</string>
+    <string name="badge_installed">Yüklü</string>
+    <string name="badge_update">Güncelle</string>
+    <string name="empty_store">Yerel katalogda henüz uygulama yok. Listeyi sunucudan almak için \"Kataloğu eşitle\"ye dokunun.</string>
+    <string name="empty_installed">Yüklü uygulamalarınızın hiçbiri bu Suitefish mağazasından değil ya da katalog henüz eşitlenmedi.</string>
+    <string name="empty_search">Aramanızla eşleşen uygulama yok.</string>
+    <string name="sync_done">Katalog güncellendi: %1$d uygulama.</string>
+    <string name="sync_offline">Sunucuya ulaşılamıyor. Son kaydedilen kataloğunuz korundu.</string>
+    <string name="last_synced">Son eşitleme: %1$s</string>
+    <string name="never">hiçbir zaman</string>
+
+    <!-- Detail -->
+    <string name="detail_download">İndir ve yükle</string>
+    <string name="detail_update">Güncelle</string>
+    <string name="detail_downloading">İndiriliyor… %%%1$d</string>
+    <string name="detail_open_uninstall">Kaldır</string>
+    <string name="app_not_in_catalog">Bu uygulama artık katalogda yok.</string>
+    <string name="detail_version">Sürüm %1$s</string>
+    <string name="detail_installed_version">Yüklü: %1$s</string>
+    <string name="detail_category">Kategori: %1$s</string>
+
+    <string name="install_help_title">Güvenilmeyen kaynaklardan uygulama yükleme</string>
+    <string name="install_help_body">Suitefish, Google Play\'den gelmeyen uygulamalar yükler, bu nedenle Android bunları \"bilinmeyen kaynak\"tan geliyormuş gibi ele alır.\n\nBir uygulama yüklediğinizde Android, Suitefish\'ten yüklemelere izin vermenizi isteyebilir:\n\n1. İstendiğinde Ayarlar\'a dokunun.\n2. Suitefish için \"Bu kaynağa izin ver\" (Bilinmeyen uygulamaları yükle) seçeneğini etkinleştirin.\n3. Geri dönün ve yüklemeyi onaylayın.\n\nBu izni istediğiniz zaman Android Ayarları &gt; Uygulamalar &gt; Özel erişim &gt; Bilinmeyen uygulamaları yükle bölümünden geri alabilirsiniz. Yalnızca güvendiğiniz uygulamaları yükleyin.</string>
+    <string name="install_help_got_it">Anladım</string>
+
+    <!-- Update confirmations -->
+    <string name="confirm_online_title">Sunucuya bağlanılsın mı?</string>
+    <string name="confirm_update_body">Güncellemeleri denetlemek için Suitefish, yüklü Suitefish uygulamaları için çevrimiçi sunucuya bağlanacak. Devam edilsin mi?</string>
+    <string name="confirm_download_body">Suitefish şimdi çevrimiçi sunucuya bağlanacak ve bu uygulamayı indirecek. Devam edilsin mi?</string>
+    <string name="updates_found">%1$d güncelleme mevcut.</string>
+    <string name="updates_none">Tüm Suitefish uygulamaları güncel.</string>
+    <string name="download_offline_title">Sunucuya ulaşılamıyor</string>
+    <string name="download_offline_body">Suitefish sunucuya ulaşamadı, bu nedenle bu uygulama indirilemedi. Cihazınız çevrimdışı olabilir veya sunucu kapalı olabilir. Kaydedilen kataloğunuz korundu.</string>
+    <string name="download_failed_title">İndirme başarısız</string>
+    <string name="download_rejected_title">İndirme reddedildi</string>
+    <string name="download_rejected_body">İndirilen dosya bozuk veya kataloğun bildirdiği uygulama değil. Dosya silindi ve hiçbir şey yüklenmedi.</string>
+    <string name="download_no_space">Bu indirme için yeterli boş depolama alanı yok.</string>
+    <string name="download_not_available">Sunucu şu anda bu dosyayı sunmuyor. Kataloğu eşitleyip yeniden deneyin.</string>
+    <string name="download_ready">Yüklemeye hazır. Devam etmek için dokunun.</string>
+    <string name="channel_progress">Süren indirmeler</string>
+    <string name="channel_result">Tamamlanan indirmeler</string>
+
+    <!-- Settings -->
+    <string name="settings_server_title">Katalog sunucusu</string>
+    <string name="settings_current_server">Geçerli: %1$s</string>
+    <string name="settings_change_server">Sunucuyu değiştir</string>
+    <string name="settings_change_warning_title">Sunucu değiştirilsin mi?</string>
+    <string name="settings_change_warning_body">Sunucuyu değiştirmek, yerel olarak kaydedilen tüm verileri (katalog, önbelleğe alınmış görseller ve indirilen dosyalar) SİLER ve uygulamayı sıfırdan yeniden başlatır. Yüklü uygulamalarınız kaldırılmaz. Devam edilsin mi?</string>
+    <string name="settings_wipe_title">Yerel verileri sıfırla</string>
+    <string name="settings_wipe_body">Yerel kataloğu, önbelleğe alınmış görselleri ve indirilen APK\'ları sil. Uygulama yeniden başlatılacak.</string>
+    <string name="settings_wipe">Sıfırla ve yeniden başlat</string>
+    <string name="settings_data_title">Depolama</string>
+    <string name="settings_show_privacy">Gizlilik bildirimini göster</string>
+    <string name="settings_show_risk">Risk bildirimini göster</string>
+    <string name="settings_show_install_help">Güvenilmeyen uygulamalar nasıl yüklenir</string>
+    <string name="donate_title">Bu uygulamayı destekleyin</string>
+    <string name="donate_body">Suitefish ücretsizdir. Beğendiyseniz uygulama için veya iyi amaçlar için bağış yapabilirsiniz.</string>
+    <string name="donate_button">Bağış yap: bugfish.eu/donate</string>
+
+    <!-- About -->
+    <string name="about_tagline">Ücretsiz, açık kaynaklı bir uygulama mağazası istemcisi.</string>
+    <string name="about_version_fmt">Sürüm %1$s</string>
+    <string name="about_body">Suitefish, bir Suitefish katalog sunucusundan uygulamalara göz atmak ve bunları yüklemek için topluluk dostu, açık kaynaklı bir istemcidir. Ücretsiz olarak sunulur; reklam yoktur ve uygulamanın kendisi tarafından eklenen bir izleme yoktur.</string>
+    <string name="about_author_title">Yazar</string>
+    <string name="about_author_body">Bugfish tarafından yapıldı — \"Dreaming in Digital.\" Bugfish; Android, çerçeveler, JavaScript, oyunlar, Windows ve web yazılımları geliştirir.</string>
+    <string name="about_website">Web sitesi: bugfishtm.github.io</string>
+    <string name="about_youtube">YouTube: youtube.com/bugfishtm</string>
+    <string name="about_repo_title">Açık kaynak</string>
+    <string name="about_repo_body">Suitefish açık kaynaklıdır. Kaynak kodu, sorunlar ve katkılar GitHub\'da memnuniyetle karşılanır.</string>
+    <string name="about_repo">GitHub: github.com/bugfishtm/suitefish-android</string>
+    <string name="ai_title">Yapay zekâ ile yapıldı</string>
+    <string name="ai_body">Suitefish, yapay zekâ (Anthropic\'in Claude modeli) yardımıyla yapılmaktadır. Kod, metinler ve çeviriler için kullanılmıştır. Hatalar olabilir; yanlış görünen her şeyi lütfen GitHub üzerinden bildirin.</string>
+    <string name="no_app_for_link">Bu adresi açabilecek bir uygulama yok: %1$s</string>
+    <string name="about_license">Ücretsiz ve açık kaynak · Kullanım sorumluluğu size aittir.</string>
+</resources>

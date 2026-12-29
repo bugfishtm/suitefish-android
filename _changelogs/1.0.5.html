@@ -1,0 +1,17 @@
+<p><strong>Version 1.0.5</strong></p>
+<p><strong>Description:</strong> Downloads continue in the background, plus many security and bug fixes.</p>
+<ul>
+<li>New: Downloads continue while you use another app or turn the screen off. A notification shows the progress, lets you cancel, and opens the installer when the download is finished. Android 13 and newer ask whether notifications are allowed; downloads also work without them.</li>
+<li>Every download is checked before Android installs it: it must be complete, be the announced app, and match its SHA-256 if the server sends one. Downloads are now kept in private storage, where other apps cannot replace them.</li>
+<li>"Allow untrusted certificates" only applies to your own custom server, and the app remembers its certificate. A different certificate is refused.</li>
+<li>Fixed: Uninstall did nothing on Android 9 and newer.</li>
+<li>Fixed: Updates of apps with versions such as 1.0.10-pro were not found.</li>
+<li>Fixed: Crashes and lost downloads when turning the device, wrong search results while typing fast, and damaged pictures that never loaded again.</li>
+<li>Fixed: The app closed at every start if the storage was full, or if a server sent a manipulated catalog.</li>
+<li>Fixed: A server could fill the whole storage with a download that never ends.</li>
+<li>Fixed: Custom servers in the local network could not be reached on Android 17. The app now asks for the permission, and only if your server needs it.</li>
+<li>Fixed: Devices set to Indonesian got the catalog in Hindi on Android 13 and older. It is now in English.</li>
+<li>Clearer messages when something goes wrong, for example if the storage is full, and a progress display with a cancel button for downloads.</li>
+<li>New: a note about the use of AI under "About", and a link to donate under "Settings".</li>
+<li>Web interface 1.1.1: the catalog contains the SHA-256 of every app, new option "Always use https", changes to users need your own password, and several security fixes.</li>
+</ul>

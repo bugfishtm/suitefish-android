@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Orange from the launcher artwork. Used only for the main action, the
+         selected tab and updates, so that it keeps its meaning. -->
+    <color name="orange_primary">#FFFF7A1A</color>
+    <color name="orange_accent">#FFFFA05C</color>
+    <color name="orange_container">#FF4A2A12</color>
+    <color name="orange_container_on">#FFFFD3B5</color>
+    <color name="on_orange">#FF1B1B1B</color>
+
+    <!-- Neutral greys, each step a little lighter: page, card, field, dialog, control -->
+    <color name="bg">#FF1C1C1C</color>
+    <color name="surface">#FF272727</color>
+    <color name="surface_variant">#FF2D2D2D</color>
+    <color name="surface_high">#FF313131</color>
+    <color name="surface_highest">#FF3C3C3C</color>
+    <color name="stroke">#FF6A6A6A</color>
+    <color name="divider">#FF383838</color>
+
+    <color name="text_primary">#FFECECEC</color>
+    <color name="text_secondary">#FFACACAC</color>
+
+    <color name="badge_installed">#FF2B3A2E</color>
+    <color name="badge_installed_text">#FFA3D3AA</color>
+    <color name="badge_update">#FFFF7A1A</color>
+    <color name="danger">#FFFF7F73</color>
+</resources>

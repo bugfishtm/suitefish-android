@@ -1,0 +1,123 @@
+<resources>
+    <!-- Tabs -->
+    <string name="tab_installed">इंस्टॉल किए गए</string>
+    <string name="tab_store">स्टोर</string>
+    <string name="tab_settings">सेटिंग</string>
+    <string name="tab_about">परिचय</string>
+
+    <!-- Onboarding -->
+    <string name="onb_welcome_title">Suitefish में आपका स्वागत है</string>
+    <string name="onb_welcome_body">Suitefish एक हल्का, ओपन-सोर्स ऐप स्टोर क्लाइंट है। यह एक ऑनलाइन कैटलॉग सर्वर से कनेक्ट होता है, उपलब्ध ऐप्स की सूची दिखाता है और आपको उन्हें डाउनलोड और इंस्टॉल करने देता है।</string>
+
+    <string name="risk_title">अपने जोखिम पर उपयोग करें</string>
+    <string name="risk_body">आप Suitefish का उपयोग पूरी तरह अपने जोखिम पर करते हैं। यह ऐप आधिकारिक ऐप स्टोर के बाहर किसी ऑनलाइन स्रोत से सॉफ़्टवेयर इंस्टॉल करता है।\n\nगलत, दुर्भावनापूर्ण या गलत तरीके से कॉन्फ़िगर किया गया कस्टम सर्वर आपको कमजोरियों, मैलवेयर या डेटा लीक के जोखिम में डाल सकता है। केवल उन्हीं सर्वरों से कनेक्ट करें जिन पर आप पूरी तरह भरोसा करते हैं। इस ऐप या किसी कस्टम सर्वर के उपयोग से होने वाले किसी भी नुकसान, डेटा हानि या सुरक्षा घटना के लिए न तो डेवलपर और न ही Suitefish ज़िम्मेदार है।</string>
+
+    <string name="privacy_title">गोपनीयता सूचना</string>
+    <string name="privacy_body_default">Suitefish वर्तमान में डिफ़ॉल्ट सर्वर का उपयोग करने के लिए कॉन्फ़िगर किया गया है।\n\nजब डिफ़ॉल्ट सर्वर का उपयोग किया जाता है, तो ऐप अपना डेटा (ऐप सूचियाँ, चित्र और डाउनलोड) suitefish.com वेबसाइट से प्राप्त करता है। जारी रखकर आप suitefish.com पर प्रकाशित डेटा नीति स्वीकार करते हैं। ऐप का उपयोग करने से पहले कृपया उस नीति की समीक्षा करें।\n\nयह सूचना हर बार शुरू होने पर दिखाई जाती है।</string>
+    <string name="privacy_body_custom">Suitefish वर्तमान में एक कस्टम सर्वर का उपयोग करने के लिए कॉन्फ़िगर किया गया है:\n\n%1$s\n\nसभी ऐप सूचियाँ, चित्र और डाउनलोड उस सर्वर से प्राप्त किए जाएंगे। Suitefish कस्टम सर्वरों की विश्वसनीयता या गोपनीयता प्रथाओं की पुष्टि नहीं कर सकता — आप जिस सर्वर से कनेक्ट करते हैं उसके लिए आप ज़िम्मेदार हैं।\n\nयह सूचना हर बार शुरू होने पर दिखाई जाती है।</string>
+    <string name="privacy_accept">मैं समझता हूँ और स्वीकार करता हूँ</string>
+    <string name="privacy_decline">बाहर निकलें</string>
+
+    <!-- Server selection -->
+    <string name="server_choose_title">सर्वर चुनें</string>
+    <string name="server_choose_body">Suitefish को ऐप्स लोड करने के लिए एक कैटलॉग सर्वर की आवश्यकता होती है। आप डिफ़ॉल्ट सर्वर का उपयोग कर सकते हैं या ऐप को अपने कस्टम सर्वर की ओर इंगित कर सकते हैं। यह चयन सहेजा जाता है और बाद में सेटिंग में बदला जा सकता है।</string>
+    <string name="server_default">डिफ़ॉल्ट सर्वर</string>
+    <string name="server_default_sub">आधिकारिक suitefish.com कैटलॉग का उपयोग करें।</string>
+    <string name="server_custom">कस्टम सर्वर</string>
+    <string name="server_custom_sub">अपने कैटलॉग सर्वर से कनेक्ट करें।</string>
+    <string name="server_custom_help">HTTPS आवश्यक है और लागू किया जाता है। एक पहुँच योग्य ऑनलाइन डोमेन या IP दर्ज करें। 443 के अलावा किसी अन्य पोर्ट का उपयोग करने के लिए :port जोड़ें (उदाहरण के लिए example.com:8443)।</string>
+    <string name="onb_accept_risk">मैं जोखिमों को समझता हूँ और स्वीकार करता हूँ</string>
+    <string name="accept_risk_first">जारी रखने के लिए कृपया पहले जोखिम सूचना स्वीकार करें।</string>
+
+    <!-- Insecure TLS toggle -->
+    <string name="allow_insecure_title">अविश्वसनीय प्रमाणपत्रों की अनुमति दें</string>
+    <string name="allow_insecure_onb">अविश्वसनीय / स्व-हस्ताक्षरित प्रमाणपत्रों की अनुमति दें</string>
+    <string name="allow_insecure_sub">स्व-हस्ताक्षरित या अन्यथा अविश्वसनीय HTTPS प्रमाणपत्र स्वीकार करें। इसे केवल उसी सर्वर के लिए सक्षम करें जिसे आप नियंत्रित करते हैं और जिस पर भरोसा करते हैं।</string>
+    <string name="allow_insecure_warn_title">अविश्वसनीय प्रमाणपत्र स्वीकार करें?</string>
+    <string name="allow_insecure_warn_body">Suitefish आपके सर्वर का प्रमाणपत्र यह जाने बिना स्वीकार करेगा कि उसे किसने जारी किया। यह अगले कनेक्शन पर दिखा प्रमाणपत्र याद रखता है और उसके बाद किसी भी दूसरे को अस्वीकार करता है।\n\nजो कोई उस पहले कनेक्शन को बीच में रोकता है, वह आपको मैलवेयर भेज सकता है। इसे केवल अपने सर्वर के लिए चालू करें और पहली बार किसी भरोसेमंद नेटवर्क से कनेक्ट करें। अगर आप बाद में प्रमाणपत्र बदलते हैं, तो इसे बंद करके फिर चालू करें।\n\nफिर भी चालू करें?</string>
+    <string name="allow_insecure_enable">सक्षम करें</string>
+    <string name="server_continue">जारी रखें</string>
+    <string name="server_invalid">अमान्य सर्वर। एक मान्य ऑनलाइन डोमेन या IP दर्ज करें। HTTPS लागू है; केवल :port जोड़ा जा सकता है।</string>
+    <string name="server_unreachable">HTTPS के माध्यम से सर्वर तक नहीं पहुँचा जा सका। पता और अपना कनेक्शन जाँचें।</string>
+    <string name="server_no_catalog">सर्वर जवाब देता है, लेकिन उसने Suitefish कैटलॉग नहीं भेजा। पता जाँचें। हो सकता है कि स्टोर बंद भी हो।</string>
+    <string name="cert_changed">आपके सर्वर का प्रमाणपत्र बदल गया है, इसलिए Suitefish ने कनेक्ट नहीं किया। अगर आपने इसे खुद बदला है, तो सेटिंग्स में अविश्वसनीय प्रमाणपत्रों की अनुमति बंद करके फिर चालू करें। अन्यथा हो सकता है कि कोई कनेक्शन को बीच में रोक रहा हो।</string>
+
+    <!-- Store / lists -->
+    <string name="search_hint">ऐप्स खोजें…</string>
+    <string name="btn_sync">कैटलॉग सिंक करें</string>
+    <string name="btn_check_updates">अपडेट जाँचें</string>
+    <string name="filter_all">सभी श्रेणियाँ</string>
+    <string name="badge_installed">इंस्टॉल किया गया</string>
+    <string name="badge_update">अपडेट</string>
+    <string name="empty_store">स्थानीय कैटलॉग में अभी कोई ऐप नहीं है। सर्वर से सूची प्राप्त करने के लिए \"कैटलॉग सिंक करें\" पर टैप करें।</string>
+    <string name="empty_installed">आपके इंस्टॉल किए गए किसी भी ऐप का स्रोत यह Suitefish स्टोर नहीं है, या कैटलॉग अभी तक सिंक नहीं हुआ है।</string>
+    <string name="empty_search">आपकी खोज से कोई ऐप मेल नहीं खाता।</string>
+    <string name="sync_done">कैटलॉग अपडेट किया गया: %1$d ऐप्स।</string>
+    <string name="sync_offline">सर्वर तक नहीं पहुँचा जा सका। आपका पिछला सहेजा गया कैटलॉग बनाए रखा गया।</string>
+    <string name="last_synced">पिछली बार सिंक: %1$s</string>
+    <string name="never">कभी नहीं</string>
+
+    <!-- Detail -->
+    <string name="detail_download">डाउनलोड और इंस्टॉल करें</string>
+    <string name="detail_update">अपडेट करें</string>
+    <string name="detail_downloading">डाउनलोड हो रहा है… %1$d %%</string>
+    <string name="detail_open_uninstall">अनइंस्टॉल करें</string>
+    <string name="app_not_in_catalog">यह ऐप अब कैटलॉग में नहीं है।</string>
+    <string name="detail_version">संस्करण %1$s</string>
+    <string name="detail_installed_version">इंस्टॉल किया गया: %1$s</string>
+    <string name="detail_category">श्रेणी: %1$s</string>
+
+    <string name="install_help_title">अविश्वसनीय स्रोतों से ऐप्स इंस्टॉल करना</string>
+    <string name="install_help_body">Suitefish ऐसे ऐप्स इंस्टॉल करता है जो Google Play से नहीं आते, इसलिए Android उन्हें \"अज्ञात स्रोत\" से आया मानता है।\n\nजब आप कोई ऐप इंस्टॉल करते हैं, तो Android आपसे Suitefish से इंस्टॉलेशन की अनुमति देने के लिए कह सकता है:\n\n1. संकेत मिलने पर, सेटिंग पर टैप करें।\n2. Suitefish के लिए \"इस स्रोत से अनुमति दें\" (अज्ञात ऐप्स इंस्टॉल करें) सक्षम करें।\n3. वापस जाएँ और इंस्टॉलेशन की पुष्टि करें।\n\nआप इस अनुमति को कभी भी Android सेटिंग &gt; ऐप्स &gt; विशेष पहुँच &gt; अज्ञात ऐप्स इंस्टॉल करें में रद्द कर सकते हैं। केवल उन्हीं ऐप्स को इंस्टॉल करें जिन पर आप भरोसा करते हैं।</string>
+    <string name="install_help_got_it">समझ गया</string>
+
+    <!-- Update confirmations -->
+    <string name="confirm_online_title">सर्वर से संपर्क करें?</string>
+    <string name="confirm_update_body">अपडेट जाँचने के लिए, Suitefish इंस्टॉल किए गए Suitefish ऐप्स के लिए ऑनलाइन सर्वर से संपर्क करेगा। जारी रखें?</string>
+    <string name="confirm_download_body">Suitefish अब ऑनलाइन सर्वर से संपर्क करेगा और इस ऐप को डाउनलोड करेगा। जारी रखें?</string>
+    <string name="updates_found">%1$d अपडेट उपलब्ध।</string>
+    <string name="updates_none">सभी Suitefish ऐप्स अद्यतित हैं।</string>
+    <string name="download_offline_title">सर्वर तक नहीं पहुँचा जा सका</string>
+    <string name="download_offline_body">Suitefish सर्वर तक नहीं पहुँच सका, इसलिए यह ऐप डाउनलोड नहीं हो सका। हो सकता है आपका डिवाइस ऑफ़लाइन हो या सर्वर बंद हो। आपका सहेजा गया कैटलॉग बनाए रखा गया।</string>
+    <string name="download_failed_title">डाउनलोड विफल</string>
+    <string name="download_rejected_title">डाउनलोड अस्वीकृत</string>
+    <string name="download_rejected_body">डाउनलोड की गई फ़ाइल क्षतिग्रस्त है या वह ऐप नहीं है जो कैटलॉग में बताया गया था। उसे हटा दिया गया और कुछ भी इंस्टॉल नहीं हुआ।</string>
+    <string name="download_no_space">इस डाउनलोड के लिए पर्याप्त खाली स्टोरेज नहीं है।</string>
+    <string name="download_not_available">सर्वर अभी यह फ़ाइल उपलब्ध नहीं कराता। कैटलॉग सिंक करें और फिर कोशिश करें।</string>
+    <string name="download_ready">इंस्टॉल के लिए तैयार। जारी रखने के लिए टैप करें।</string>
+    <string name="channel_progress">चल रहे डाउनलोड</string>
+    <string name="channel_result">पूरे हुए डाउनलोड</string>
+
+    <!-- Settings -->
+    <string name="settings_server_title">कैटलॉग सर्वर</string>
+    <string name="settings_current_server">वर्तमान: %1$s</string>
+    <string name="settings_change_server">सर्वर बदलें</string>
+    <string name="settings_change_warning_title">सर्वर बदलें?</string>
+    <string name="settings_change_warning_body">सर्वर बदलने से सभी स्थानीय रूप से सहेजे गए डेटा (कैटलॉग, कैश की गई छवियाँ और डाउनलोड की गई फ़ाइलें) हट जाएंगे और ऐप नए सिरे से पुनः आरंभ होगा। आपके इंस्टॉल किए गए ऐप्स नहीं हटाए जाते। जारी रखें?</string>
+    <string name="settings_wipe_title">स्थानीय डेटा रीसेट करें</string>
+    <string name="settings_wipe_body">स्थानीय कैटलॉग, कैश की गई छवियाँ और डाउनलोड किए गए APK हटाएँ। ऐप पुनः आरंभ होगा।</string>
+    <string name="settings_wipe">रीसेट करें और पुनः आरंभ करें</string>
+    <string name="settings_data_title">संग्रहण</string>
+    <string name="settings_show_privacy">गोपनीयता सूचना दिखाएँ</string>
+    <string name="settings_show_risk">जोखिम सूचना दिखाएँ</string>
+    <string name="settings_show_install_help">अविश्वसनीय ऐप्स कैसे इंस्टॉल करें</string>
+    <string name="donate_title">इस ऐप का समर्थन करें</string>
+    <string name="donate_body">Suitefish मुफ़्त है। अगर आपको यह पसंद है, तो आप ऐप के लिए या अच्छे कार्यों के लिए दान कर सकते हैं।</string>
+    <string name="donate_button">दान करें: bugfish.eu/donate</string>
+
+    <!-- About -->
+    <string name="about_tagline">एक निःशुल्क, ओपन-सोर्स ऐप स्टोर क्लाइंट।</string>
+    <string name="about_version_fmt">संस्करण %1$s</string>
+    <string name="about_body">Suitefish एक समुदाय-अनुकूल, ओपन-सोर्स क्लाइंट है जो Suitefish कैटलॉग सर्वर से ऐप्स ब्राउज़ और इंस्टॉल करने के लिए है। यह निःशुल्क प्रदान किया जाता है, बिना विज्ञापनों और ऐप द्वारा स्वयं जोड़ी गई किसी ट्रैकिंग के।</string>
+    <string name="about_author_title">लेखक</string>
+    <string name="about_author_body">Bugfish द्वारा बनाया गया — \"Dreaming in Digital.\" Bugfish Android, फ्रेमवर्क, JavaScript, गेम, Windows और वेब सॉफ़्टवेयर पर काम करता है।</string>
+    <string name="about_website">वेबसाइट: bugfishtm.github.io</string>
+    <string name="about_youtube">YouTube: youtube.com/bugfishtm</string>
+    <string name="about_repo_title">ओपन सोर्स</string>
+    <string name="about_repo_body">Suitefish ओपन सोर्स है। स्रोत कोड, इश्यू और योगदान GitHub पर स्वागत योग्य हैं।</string>
+    <string name="about_repo">GitHub: github.com/bugfishtm/suitefish-android</string>
+    <string name="ai_title">AI की मदद से बनाया गया</string>
+    <string name="ai_body">Suitefish आर्टिफ़िशियल इंटेलिजेंस (Anthropic का Claude) की मदद से बनाया जाता है। इसका उपयोग कोड, टेक्स्ट और अनुवाद के लिए किया गया। गलतियाँ संभव हैं, इसलिए जो भी गलत लगे, कृपया GitHub पर बताएं।</string>
+    <string name="no_app_for_link">कोई ऐप यह पता नहीं खोल सकता: %1$s</string>
+    <string name="about_license">निःशुल्क और ओपन सोर्स · अपने जोखिम पर उपयोग करें।</string>
+</resources>
